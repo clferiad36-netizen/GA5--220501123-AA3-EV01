@@ -1,0 +1,38 @@
+
+.a {
+    border: 5px solid orange;
+    padding: 10px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.c {
+    background: #fff9b0;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.d {
+    background: #d1b05f;
+    padding: 20px;
+    text-align: right;
+}
+
+.b {
+    border: 5px solid purple;
+    padding: 10px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.e {
+    background: #978299;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.f {
+    background: #a385bc;
+    padding: 20px;
+    text-align: right;
+}
